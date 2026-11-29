@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1036,
+  "structure": "umbrella",
+  "slug": "retainingwallcontractorsnearme-109",
+  "project": "retaining-wall-contractors-faq-d7f5682646192a44c035984cec9c7684",
+  "parent_t1_ref": "retainingwallcontractorsnearme-154",
+  "node_role": "feeder",
+  "money_target": "retainingwallcontractorsnearme.com",
+  "primary_kw": "retaining wall contractors faq",
+  "intended_url": "https://aumedia.neocities.org/retaining-wall-contractors-faq-d7f5682646192a44c035984cec9c7684/",
+  "tier": "T2",
+  "writeback_nonce": "b892e43b442ca6c1",
+  "links": [
+    {
+      "target_url": "http://retaining-wall-contractors-5cef548607d04210f676eb15a35d0457a4ac.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "retaining wall contractors",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
